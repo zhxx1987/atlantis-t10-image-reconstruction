@@ -1,0 +1,90 @@
+{
+  "schema": "atlantis-gallery-publication/1",
+  "approval_digest": "b44526181a4c357bfb2c1e7a6fe1f7be7f5ad6928353643cc9ca261a7af1cb5e",
+  "files": [
+    {
+      "file": "preview/asset/basecolor.png",
+      "bytes": 12558966,
+      "sha256": "140dc1f5608ab2e33e952646d8ed112716c00f623c32bca04a4827f664438338",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/asset/geometry.bin",
+      "bytes": 89961560,
+      "sha256": "2b7019b780e0a05ed568422b3fee843e47a9a973a2455f9460d9ead78d8af5d7",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/asset/normal.png",
+      "bytes": 29474413,
+      "sha256": "36264911138be52a0e0f675a3d9436441f445122493d263fb7c800340955fb7c",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/asset/orm.png",
+      "bytes": 9992642,
+      "sha256": "8d2a7602776c64af0bdc45fbe3361c0e618b1a96cebde71181d426d67f8de24a",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/asset/t10.gltf",
+      "bytes": 1657614,
+      "sha256": "38f650a9d172c03c042ecb72cc7a5bb3de01c735c10f7f090f909105a5c834ea",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/controller.js",
+      "bytes": 14149,
+      "sha256": "e8a44912deaa681e2034619a1914854c315c28627b86e608a6596ec605befefe",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/course.glb",
+      "bytes": 1276252,
+      "sha256": "8bbd662184594307da7edd6006655393afc4212c9029188a01c12944cd99abf9",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/flash.glb",
+      "bytes": 1192,
+      "sha256": "d4d6825834bb875dbe84b28a8cc6b103ff99a705edf98447a9ea254724d7ed6f",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/gallery_motion.py",
+      "bytes": 377,
+      "sha256": "86278c6ab94f92b36d0b4a4ab0463cf809a53f2b786331c8e39a49cd00f5422b",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/joints.json",
+      "bytes": 4991,
+      "sha256": "37b11168f59aa458a3990257101442395ffd8375b97af064da000603347dee7f",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/quad-edges.bin",
+      "bytes": 36465476,
+      "sha256": "e6585ee278e879d6380c205b246465c049c891f2ea38f7337170778e3eee1ae0",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/quad-edges.json",
+      "bytes": 307569,
+      "sha256": "9d75bf8c4e96660d08bd2716c3dafb10ba821c06232c20b54afa58f853296620",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/tank_motion.py",
+      "bytes": 8079,
+      "sha256": "0a8f7180d2693e39daf6d5b060ac0bb5e4141637ba5bbf994d110b42430d06f8",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/drive/terrain_contact.py",
+      "bytes": 6073,
+      "sha256": "ae70e0313bc017c3ba061cbdd3f322e6df78b378df6e67ffb684c04f7b66d977",
+      "destination": "creator-pages"
+    }
+  ]
+}
